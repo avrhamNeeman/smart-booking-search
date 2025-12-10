@@ -37,5 +37,5 @@ See: `/docs/roadmap.md`
 
 ## Contact
 For partnership / API access:
-- Email: <your-email>
-- GitHub: <your-github-username>
+- Email: aneeman2010@gmail.com
+- GitHub: avrhamNeeman
